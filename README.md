@@ -1,4 +1,4 @@
-# nifty50-iv-surface-reconstruction
+# Nifty50 IV Surface Reconstruction
 
 A two-step pipeline for reconstructing missing implied volatility values across a NIFTY50 options surface, combining volatility smile interpolation with a gradient boosting residual correction ensemble.
 
